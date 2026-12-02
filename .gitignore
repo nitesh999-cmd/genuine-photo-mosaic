@@ -1,0 +1,23 @@
+# This repository holds code and notes only. Photos, catalogues and outputs never belong here.
+__pycache__/
+*.pyc
+.venv/
+
+# belt and braces: the working folder lives outside the repo (see MOSAIC_ROOT), but ignore its parts anyway
+raw/
+zips/
+work/
+out/
+sheets/
+deliver/
+models/
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.tif
+*.tiff
+*.mp4
+*.zip
+*.npy
+*.onnx

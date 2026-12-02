@@ -1,0 +1,6 @@
+pillow
+pillow-heif
+imagehash
+numpy
+scipy
+opencv-python-headless
